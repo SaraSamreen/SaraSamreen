@@ -1,8 +1,19 @@
 <h1 align="center">Sara Samreen</h1>
 
+<p align="center">
+Software Developer • Mobile & Full-Stack Developer
+</p>
+
 ### 🧑‍💻 About
 
-I'm a software developer with a focus on iOS, building native apps with Swift and SwiftUI. 
+I'm a software developer passionate about building mobile and web applications.
+
+I work across native iOS development with Swift and SwiftUI, Android development with Kotlin, and full-stack web development using the MERN stack.
+
+I enjoy building scalable applications with clean architecture, cloud integration, and user-focused experiences.
+
+**💡 Interests:** Mobile Development • iOS • Android • MERN • Firebase • AI Applications
+
 
 ### 🎓 Education
 
@@ -13,24 +24,15 @@ I'm a software developer with a focus on iOS, building native apps with Swift an
 ### 🛠️ Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=swift" height="40" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="40" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" />
-  <img src="https://skillicons.dev/icons?i=figma" height="40" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" />
+  <img src="https://skillicons.dev/icons?i=swift,kotlin,flutter,androidstudio,firebase,react,nodejs,mongodb,js,git,github,figma,vscode" />
 </p>
 
 | Area | Tools |
 |---|---|
-| iOS (primary) | Swift, SwiftUI, UIKit, SwiftData, Core Data |
-| Web Development | JavaScript, React, Node.js, MongoDB (MERN Stack) |
-| Backend & Sync | Firebase, Firestore, Firebase Auth |
-| Architecture | MVVM, MVC |
+| Mobile Development | Swift, SwiftUI, UIKit, Kotlin|
+| Web Development | JavaScript, React, Node.js, MongoDB (MERN) |
+| Backend & Cloud | Firebase, Firestore, REST APIs |
+| Architecture | MVVM, MVC, Clean Architecture |
 
 ---
 
@@ -50,3 +52,5 @@ I'm a software developer with a focus on iOS, building native apps with Swift an
 <a href="https://linkedin.com/in/sara-s-240201286">LinkedIn</a> &nbsp;·&nbsp;
 <a href="mailto:sarasamreen73@gmail.com">Email</a>
 </p>
+
+
