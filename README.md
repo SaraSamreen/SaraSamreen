@@ -24,7 +24,7 @@ I enjoy building scalable applications with clean architecture, cloud integratio
 ### 🛠️ Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=swift,kotlin,flutter,androidstudio,firebase,react,nodejs,mongodb,js,git,github,figma,vscode" />
+  <img src="https://skillicons.dev/icons?i=swift,kotlin,androidstudio,firebase,react,nodejs,mongodb,js,git,github,figma,vscode" />
 </p>
 
 | Area | Tools |
