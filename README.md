@@ -79,16 +79,34 @@ building_with:
 </p>
 
 <details>
-<summary><b>Beyond the code · community</b></summary>
+<summary><b>🌿 Beyond the terminal · leadership &amp; community</b></summary>
 
-- **Vice President**, CS Adventure Society · COMSATS · 2024–2026
-- **PR Co-Head**, TEDxCUI Islamabad · 2023
+### Building connections, too.
+
+**Vice President · CS Adventure Society**  
+COMSATS University Islamabad · 2024–2026  
+Co-led the society and helped take student activities from planning to delivery.
+
+**PR Co-Head · TEDxCUI Islamabad**  
+2023  
+Co-led public relations, event promotion, and audience communications.
 
 </details>
 
 ---
 
+<p align="center"><sub>THERE’S MORE BEHIND THE CODE</sub></p>
+
+<h3 align="center">Step inside my workspace.</h3>
+
 <p align="center">
-  <b>Curious about what I’m building?</b><br />
-  Explore my pinned repositories below or step inside <a href="https://sarasamreen.github.io/Portfolio/desktop">SS/OS — my interactive desktop portfolio</a>.
+  Meet <b>SS/OS</b> — my portfolio, reimagined as an interactive desktop.<br />
+  Open the apps. Explore the projects. Get to know the engineer.
 </p>
+
+<p align="center">
+  <a href="https://sarasamreen.github.io/Portfolio/desktop"><img src="https://img.shields.io/badge/Explore%20SS%2FOS-C4B5FD?style=for-the-badge" alt="Explore SS/OS interactive portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sara-s-240201286"><img src="https://img.shields.io/badge/Let’s%20Connect-86E3CA?style=for-the-badge" alt="Connect with Sara on LinkedIn" /></a>
+</p>
+
+<p align="center"><sub>Prefer the source? My pinned repositories are just below. ↓</sub></p>
