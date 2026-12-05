@@ -47,15 +47,12 @@ March–August 2026
 Native iOS development with MVVM, reusable interfaces, REST APIs, persistence, multilingual localization, and right-to-left layouts.
 
 <details>
-<summary><b>Beyond the code · community & learning</b></summary>
+<summary><b>Beyond the code · community</b></summary>
 
 **Community**
 - Vice President, CS Adventure Society · COMSATS · September 2024–January 2026
 - PR Co-Head, TEDxCUI Islamabad · February–October 2023
 
-**Certifications**
-- IBM / Coursera — Prompt Engineering for Generative AI: Build Better AI Prompts · November 2026
-- IBM / Coursera — Flutter and Dart: Developing iOS, Android, and Mobile Apps · October 2026
 
 </details>
 
