@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="./assets/sara-banner.svg" alt="Sara Samreen — Software Engineer. Native iOS, Flutter and AI-powered web products." width="100%" />
+  <img src="./assets/sara-banner.svg" alt="Sara Samreen — Software Engineer. Building across mobile, web and AI." width="100%" />
 </p>
 
 <p align="center">
-  <b>Building thoughtful products, from interface to infrastructure.</b><br />
+  <b>Building mobile, web &amp; AI-powered products.</b><br />
   Mobile &amp; web development · APIs &amp; integrations · AI-powered experiences
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sara-s-240201286"><img src="https://img.shields.io/badge/LinkedIn-C4B5FD?style=for-the-badge&logo=linkedin&logoColor=252038" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/sara-s-240201286"><img src="https://img.shields.io/badge/LinkedIn-C4B5FD?style=for-the-badge&amp;logo=linkedin&amp;logoColor=252038" alt="Connect on LinkedIn" /></a>
   <a href="https://sarasamreen.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-C4B5FD?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=252038" alt="Visit Sara’s portfolio" /></a>
 </p>
 
@@ -90,5 +90,5 @@ building_with:
 
 <p align="center">
   <b>Curious about what I’m building?</b><br />
-  Explore my pinned repositories below or visit my <a href="https://sarasamreen.github.io/Portfolio/">portfolio</a>.
+  Explore my pinned repositories below or step inside <a href="https://sarasamreen.github.io/Portfolio/desktop">SS/OS — my interactive desktop portfolio</a>.
 </p>
