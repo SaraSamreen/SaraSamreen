@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">Sara Samreen — Software Engineer</title>
+<desc id="desc">Native iOS, Flutter and AI-powered web products. From an idea to an experience.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101426"/><stop offset="1" stop-color="#222041"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#c4b5fd"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c4b5fd" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="1200" height="400" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="400" rx="24" fill="url(#grid)"/>
+<circle cx="1000" cy="200" r="164" fill="none" stroke="#c4b5fd" stroke-opacity=".12"/>
+<circle cx="1000" cy="200" r="125" fill="none" stroke="#7dd3fc" stroke-opacity=".12"/>
+<path d="M64 66H110" stroke="url(#accent)" stroke-width="4"/>
+<text x="125" y="72" fill="#c4b5fd" font-family="monospace" font-size="14" letter-spacing="3">IDEAS INTO EXPERIENCES</text>
+<text x="60" y="158" fill="#f5f3ff" font-family="DejaVu Sans,Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Sara Samreen</text>
+<text x="64" y="205" fill="#c4b5fd" font-family="DejaVu Sans,Arial,sans-serif" font-size="25">Software Engineer</text>
+<text x="64" y="252" fill="#cbd5e1" font-family="DejaVu Sans,Arial,sans-serif" font-size="19">Thoughtful interfaces. Connected systems.</text>
+<g font-family="monospace" font-size="14" text-anchor="middle">
+<rect x="64" y="298" width="125" height="36" rx="18" fill="#c4b5fd" fill-opacity=".12" stroke="#c4b5fd" stroke-opacity=".25"/><text x="126" y="321" fill="#e9d5ff">NATIVE iOS</text>
+<rect x="201" y="298" width="112" height="36" rx="18" fill="#7dd3fc" fill-opacity=".1" stroke="#7dd3fc" stroke-opacity=".25"/><text x="257" y="321" fill="#bae6fd">FLUTTER</text>
+<rect x="325" y="298" width="170" height="36" rx="18" fill="#c4b5fd" fill-opacity=".12" stroke="#c4b5fd" stroke-opacity=".25"/><text x="410" y="321" fill="#e9d5ff">AI + WEB PRODUCTS</text>
+</g>
+<g transform="translate(875 64)">
+<rect width="168" height="276" rx="28" fill="#0e1324" stroke="#a5b4fc" stroke-width="2"/>
+<rect x="56" y="12" width="56" height="6" rx="3" fill="#343a55"/>
+<rect x="16" y="40" width="136" height="87" rx="12" fill="#2d2b50"/>
+<path d="M36 102L60 83L81 91L108 62L132 71" fill="none" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="108" cy="62" r="5" fill="#7dd3fc"/>
+<rect x="17" y="145" width="83" height="8" rx="4" fill="#cbd5e1"/>
+<rect x="17" y="163" width="130" height="5" rx="2" fill="#404862"/>
+<rect x="17" y="178" width="107" height="5" rx="2" fill="#404862"/>
+<rect x="17" y="207" width="134" height="34" rx="10" fill="url(#accent)"/>
+<path d="M73 224H95M89 218L95 224L89 230" fill="none" stroke="#222041" stroke-width="2" stroke-linecap="round"/>
+<rect x="57" y="258" width="54" height="4" rx="2" fill="#404862"/>
+</g>
+<g transform="translate(1030 102)"><rect width="104" height="58" rx="12" fill="#292641" stroke="#595075"/><text x="52" y="37" text-anchor="middle" fill="#ddd6fe" font-family="monospace" font-size="26">&lt;/&gt;</text></g>
+<g transform="translate(809 258)"><rect width="111" height="49" rx="12" fill="#172b3a" stroke="#365569"/><text x="55" y="31" text-anchor="middle" fill="#bae6fd" font-family="monospace" font-size="16">build()</text></g>
+</svg>
