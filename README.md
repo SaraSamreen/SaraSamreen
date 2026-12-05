@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <b>I build mobile experiences and the systems behind them.</b><br />
-  Swift &amp; Flutter apps · Full-stack web · AI-powered workflows
+  <b>Building thoughtful products, from interface to infrastructure.</b><br />
+  Mobile &amp; web development · APIs &amp; integrations · AI-powered experiences
 </p>
 
 <p align="center">
@@ -14,15 +14,17 @@
 
 ---
 
-### A little about me
+### Hello, I'm Sara 👋
 
-I'm **Sara**, a software engineer based in **Islamabad, Pakistan**. I enjoy taking a product from its first screen to working APIs, persistent data, and a complete user experience.
+I'm a software engineer based in **Islamabad**, building mobile and web products that bring together intuitive interfaces, reliable APIs, and useful integrations.
 
-- **At Stackware**, I develop cross-platform application features with Flutter and Dart.
-- **Previously at Cybron Technologies**, I built native iOS features with Swift, SwiftUI, and UIKit.
-- **B.S. Computer Science**, COMSATS University Islamabad · 2022–2026.
+Currently, I develop cross-platform features at **Stackware Ltd.** Previously, I built native iOS experiences at **Cybron Technologies**, working with Swift, SwiftUI, UIKit, and localization.
 
-### My toolkit
+🎓 **B.S. Computer Science** · COMSATS University Islamabad
+
+---
+
+### What I work with 🛠️
 
 <p>
   <img src="https://skillicons.dev/icons?i=swift,flutter,dart,react,nodejs,js,python,firebase,mongodb,docker,git,linux&amp;perline=6" alt="Swift, Flutter, Dart, React, Node.js, JavaScript, Python, Firebase, MongoDB, Docker, Git and Linux" />
@@ -36,29 +38,17 @@ I'm **Sara**, a software engineer based in **Islamabad, Pakistan**. I enjoy taki
 | **AI & media** | LLM API integration · Google ML Kit · FFmpeg |
 | **Development & delivery** | Git · GitHub · GitLab · Linux · Docker · CI/CD |
 
-### Experience
-
-**Associate Software Engineer · Stackware Ltd.**  
-September 2026–present  
-Flutter features, end-to-end application workflows, API integrations, and reliability improvements.
-
-**iOS Developer Apprentice · Cybron Technologies**  
-March–August 2026  
-Native iOS development with MVVM, reusable interfaces, REST APIs, persistence, multilingual localization, and right-to-left layouts.
-
 <details>
 <summary><b>Beyond the code · community</b></summary>
 
-**Community**
-- Vice President, CS Adventure Society · COMSATS · September 2024–January 2026
-- PR Co-Head, TEDxCUI Islamabad · February–October 2023
-
+- **Vice President**, CS Adventure Society · COMSATS · 2024–2026
+- **PR Co-Head**, TEDxCUI Islamabad · 2023
 
 </details>
 
 ---
 
 <p align="center">
-  <b>Have an app idea or an interesting engineering problem?</b><br />
-  <a href="https://www.linkedin.com/in/sara-s-240201286">Let's connect on LinkedIn</a>
+  <b>Curious about what I’m building?</b><br />
+  Explore my pinned repositories below or visit my <a href="https://sarasamreen.github.io/Portfolio/">portfolio</a>.
 </p>
