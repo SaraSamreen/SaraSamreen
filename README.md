@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sara-s-240201286"><img src="https://img.shields.io/badge/LinkedIn-Connect-C4B5FD?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-  <a href="#selected-work"><img src="https://img.shields.io/badge/Explore-My_work-C4B5FD?style=for-the-badge" alt="Explore selected projects" /></a>
+  <a href="https://www.linkedin.com/in/sara-s-240201286"><img src="https://img.shields.io/badge/LinkedIn-C4B5FD?style=for-the-badge&logo=linkedin&logoColor=252038" alt="Connect on LinkedIn" /></a>
+  <a href="#selected-work"><img src="https://img.shields.io/badge/My%20Work-C4B5FD?style=for-the-badge&logo=github&logoColor=252038" alt="Explore selected projects" /></a>
 </p>
 
 ---
