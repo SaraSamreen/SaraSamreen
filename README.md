@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sara-s-240201286"><img src="https://img.shields.io/badge/LinkedIn-C4B5FD?style=for-the-badge&logo=linkedin&logoColor=252038" alt="Connect on LinkedIn" /></a>
+  <a href="https://sarasamreen.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-C4B5FD?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=252038" alt="Visit Sara’s portfolio" /></a>
   <a href="#selected-work"><img src="https://img.shields.io/badge/My%20Work-C4B5FD?style=for-the-badge&logo=github&logoColor=252038" alt="Explore selected projects" /></a>
 </p>
 
@@ -20,7 +21,6 @@ I'm **Sara**, a software engineer based in **Islamabad, Pakistan**. I enjoy taki
 
 - **At Stackware**, I develop cross-platform application features with Flutter and Dart.
 - **Previously at Cybron Technologies**, I built native iOS features with Swift, SwiftUI, and UIKit.
-- My work spans **offline translation, personal finance, travel planning, and AI content creation**.
 - **B.S. Computer Science**, COMSATS University Islamabad · 2022–2026.
 
 ### Selected work
