@@ -14,29 +14,69 @@
 
 ---
 
-### Hello, I'm Sara 👋
+### `~/sara/about.yaml`
 
-I'm a software engineer based in **Islamabad**, building mobile and web products that bring together intuitive interfaces, reliable APIs, and useful integrations.
+```yaml
+name: Sara Samreen
+based_in: Islamabad, Pakistan
+role: Software Engineer
 
-Currently, I develop cross-platform features at **Stackware Ltd.** Previously, I built native iOS experiences at **Cybron Technologies**, working with Swift, SwiftUI, UIKit, and localization.
+now: Associate Software Engineer @ Stackware
+previously: iOS Developer Apprentice @ Cybron Technologies
+education: BS Computer Science · COMSATS Islamabad
 
-🎓 **B.S. Computer Science** · COMSATS University Islamabad
+building_with:
+  mobile: Swift · SwiftUI · UIKit · Flutter
+  web: React · Node.js · REST APIs
+  ai: LLM integrations · content workflows
+```
 
----
+### `~/sara/toolbox`
 
-### What I work with 🛠️
-
-<p>
-  <img src="https://skillicons.dev/icons?i=swift,flutter,dart,react,nodejs,js,python,firebase,mongodb,docker,git,linux&amp;perline=6" alt="Swift, Flutter, Dart, React, Node.js, JavaScript, Python, Firebase, MongoDB, Docker, Git and Linux" />
+<p align="center"><sub>01 / MOBILE</sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Swift-C4B5FD?style=for-the-badge" alt="Swift" />
+  <img src="https://img.shields.io/badge/SwiftUI-C4B5FD?style=for-the-badge" alt="SwiftUI" />
+  <img src="https://img.shields.io/badge/UIKit-C4B5FD?style=for-the-badge" alt="UIKit" />
+  <img src="https://img.shields.io/badge/Flutter-C4B5FD?style=for-the-badge" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-C4B5FD?style=for-the-badge" alt="Dart" />
 </p>
 
-| Where I work | What I use |
-| :--- | :--- |
-| **Mobile experiences** | Swift · SwiftUI · UIKit · Flutter · Dart |
-| **Web & APIs** | React · Node.js · Express · FastAPI · REST APIs |
-| **Data & persistence** | Core Data · SwiftData · Firestore · MongoDB · SQL · Supabase |
-| **AI & media** | LLM API integration · Google ML Kit · FFmpeg |
-| **Development & delivery** | Git · GitHub · GitLab · Linux · Docker · CI/CD |
+<p align="center"><sub>02 / WEB &amp; APIs</sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-7DD3FC?style=for-the-badge" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-7DD3FC?style=for-the-badge" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-7DD3FC?style=for-the-badge" alt="Express" />
+  <img src="https://img.shields.io/badge/FastAPI-7DD3FC?style=for-the-badge" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/REST%20APIs-7DD3FC?style=for-the-badge" alt="REST APIs" />
+</p>
+
+<p align="center"><sub>03 / DATA &amp; CLOUD</sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Firebase-86E3CA?style=for-the-badge" alt="Firebase" />
+  <img src="https://img.shields.io/badge/MongoDB-86E3CA?style=for-the-badge" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Supabase-86E3CA?style=for-the-badge" alt="Supabase" />
+  <img src="https://img.shields.io/badge/SQL-86E3CA?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/Core%20Data-86E3CA?style=for-the-badge" alt="Core Data" />
+  <img src="https://img.shields.io/badge/SwiftData-86E3CA?style=for-the-badge" alt="SwiftData" />
+</p>
+
+<p align="center"><sub>04 / AI &amp; MEDIA</sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/LLM%20APIs-F0B7D7?style=for-the-badge" alt="LLM APIs" />
+  <img src="https://img.shields.io/badge/Google%20ML%20Kit-F0B7D7?style=for-the-badge" alt="Google ML Kit" />
+  <img src="https://img.shields.io/badge/FFmpeg-F0B7D7?style=for-the-badge" alt="FFmpeg" />
+</p>
+
+<p align="center"><sub>05 / TOOLS &amp; DELIVERY</sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F6D794?style=for-the-badge" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-F6D794?style=for-the-badge" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitLab-F6D794?style=for-the-badge" alt="GitLab" />
+  <img src="https://img.shields.io/badge/Linux-F6D794?style=for-the-badge" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-F6D794?style=for-the-badge" alt="Docker" />
+  <img src="https://img.shields.io/badge/CI%2FCD-F6D794?style=for-the-badge" alt="CI/CD" />
+</p>
 
 <details>
 <summary><b>Beyond the code · community</b></summary>
