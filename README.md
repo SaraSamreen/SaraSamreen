@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Building mobile, web &amp; AI-powered products.</b><br />
-  Mobile &amp; web development · APIs &amp; integrations · AI-powered experiences
+  <b>Building mobile, web &amp; AI-powered products.</b>
 </p>
 
 <p align="center">
@@ -30,6 +29,8 @@ building_with:
   web: React · Node.js · REST APIs
   ai: LLM integrations · content workflows
 ```
+
+---
 
 ### `~/sara/toolbox`
 
@@ -78,35 +79,30 @@ building_with:
   <img src="https://img.shields.io/badge/CI%2FCD-F6D794?style=for-the-badge" alt="CI/CD" />
 </p>
 
-<details>
-<summary><b>🌿 Beyond the terminal · leadership &amp; community</b></summary>
+---
 
-### Building connections, too.
+<details>
+<summary><b>🌿 Leadership &amp; community</b></summary>
 
 **Vice President · CS Adventure Society**  
-COMSATS University Islamabad · 2024–2026  
-Co-led the society and helped take student activities from planning to delivery.
+COMSATS University Islamabad · 2024–2026
 
 **PR Co-Head · TEDxCUI Islamabad**  
-2023  
-Co-led public relations, event promotion, and audience communications.
+2023
 
 </details>
 
 ---
 
-<p align="center"><sub>THERE’S MORE BEHIND THE CODE</sub></p>
-
 <h3 align="center">Step inside my workspace.</h3>
 
 <p align="center">
-  Meet <b>SS/OS</b> — my portfolio, reimagined as an interactive desktop.<br />
-  Open the apps. Explore the projects. Get to know the engineer.
+  Meet <b>SS/OS</b> — explore my work through an interactive desktop.
 </p>
 
 <p align="center">
   <a href="https://sarasamreen.github.io/Portfolio/desktop"><img src="https://img.shields.io/badge/Explore%20SS%2FOS-C4B5FD?style=for-the-badge" alt="Explore SS/OS interactive portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sara-s-240201286"><img src="https://img.shields.io/badge/Let’s%20Connect-86E3CA?style=for-the-badge" alt="Connect with Sara on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/sara-s-240201286"><img src="https://img.shields.io/badge/Let%27s%20Connect-86E3CA?style=for-the-badge" alt="Connect with Sara on LinkedIn" /></a>
 </p>
 
 <p align="center"><sub>Prefer the source? My pinned repositories are just below. ↓</sub></p>
